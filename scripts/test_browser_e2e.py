@@ -23,7 +23,7 @@ def check_site(page, url, mobile=False):
     page.add_init_script("try { sessionStorage.setItem(\'jdj-intro-seen\',\'1\'); localStorage.setItem(\'jdj-intro-skip-v1\',\'1\'); } catch(e) {}")
     # No analytics, external adverts, game pages or third-party images in CI.
     page.route("https://**", lambda route: route.abort())
-    page.add_init_script("""() => {
+    page.add_init_script("""(() => {
         window.__vaultPerf = {lcpMs:null, cls:0};
         try { new PerformanceObserver(list => {
             for (const entry of list.getEntries()) window.__vaultPerf.lcpMs = entry.startTime;
@@ -31,7 +31,7 @@ def check_site(page, url, mobile=False):
         try { new PerformanceObserver(list => {
             for (const entry of list.getEntries()) if (!entry.hadRecentInput) window.__vaultPerf.cls += entry.value;
         }).observe({type:'layout-shift', buffered:true}); } catch(e) {}
-    }""")
+    })()""")
     page.goto(url, wait_until="domcontentloaded", timeout=20000)
     assert page.locator("html").evaluate("(el)=>el.classList.contains('skip-joker-intro')"), "Returning visitor did not get early intro bypass"
 
