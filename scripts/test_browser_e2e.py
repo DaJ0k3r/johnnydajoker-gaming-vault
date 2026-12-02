@@ -23,6 +23,15 @@ def check_site(page, url, mobile=False):
     page.add_init_script("try { sessionStorage.setItem(\'jdj-intro-seen\',\'1\'); localStorage.setItem(\'jdj-intro-skip-v1\',\'1\'); } catch(e) {}")
     # No analytics, external adverts, game pages or third-party images in CI.
     page.route("https://**", lambda route: route.abort())
+    page.add_init_script("""() => {
+        window.__vaultPerf = {lcpMs:null, cls:0};
+        try { new PerformanceObserver(list => {
+            for (const entry of list.getEntries()) window.__vaultPerf.lcpMs = entry.startTime;
+        }).observe({type:'largest-contentful-paint', buffered:true}); } catch(e) {}
+        try { new PerformanceObserver(list => {
+            for (const entry of list.getEntries()) if (!entry.hadRecentInput) window.__vaultPerf.cls += entry.value;
+        }).observe({type:'layout-shift', buffered:true}); } catch(e) {}
+    }""")
     page.goto(url, wait_until="domcontentloaded", timeout=20000)
     assert page.locator("html").evaluate("(el)=>el.classList.contains('skip-joker-intro')"), "Returning visitor did not get early intro bypass"
 
@@ -30,6 +39,23 @@ def check_site(page, url, mobile=False):
     assert page.locator("#grid .card").count() > 3, "No live catalogue cards"
     assert int(page.locator("#total").inner_text()) >= 100, "Unexpected catalogue count"
     assert page.locator("#daily-play").get_attribute("href") not in ("", "#", None), "Daily game not resolved"
+    # Local Chromium lab baseline, not production field Core Web Vitals.
+    page.wait_for_timeout(1000)
+    baseline = page.evaluate("""() => {
+        const nav = performance.getEntriesByType('navigation')[0];
+        const paint = performance.getEntriesByName('first-contentful-paint')[0];
+        return {fcpMs: paint?.startTime ?? null, lcpMs: window.__vaultPerf.lcpMs,
+                clsObserved: window.__vaultPerf.cls, domContentLoadedMs: nav.domContentLoadedEventEnd,
+                resourceCount: performance.getEntriesByType('resource').length,
+                resourceTransferBytes: performance.getEntriesByType('resource').reduce((n,r)=>n+r.transferSize,0)};
+    }""")
+    print("LAB BASELINE", "mobile" if mobile else "desktop", baseline, flush=True)
+    assert page.locator("#grid .vault-status.verified").first.inner_text() == "✓ Link checked"
+    page.locator("#device").select_option("Both")
+    expected = page.evaluate("""() => window.VAULT_CATALOG.filter(g =>
+        g.status === 'verified' && (g.legacyDevice || ((g.tags || []).includes('mobile-listed') ? 'Both' : 'PC')) === 'Both').length""")
+    assert int(page.locator("#visible").inner_text()) == expected, "Mobile filter includes PC-only listings"
+    page.locator("#device").select_option("all")
     page.locator("#search").fill("Krunker")
     page.wait_for_timeout(250)
     assert page.locator("#grid .card").count() >= 1, "Search did not find Krunker"
