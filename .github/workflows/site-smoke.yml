@@ -67,6 +67,7 @@ jobs:
           cp index.html admin.html about.html privacy.html contact.html takedown.html robots.txt sitemap.xml preview/
           cp -R genres preview/genres
           cp -R data preview/data
+          cp -R games preview/games
           for dir in assets images img css js fonts; do
             if [ -d "$dir" ]; then cp -R "$dir" "preview/$dir"; fi
           done
