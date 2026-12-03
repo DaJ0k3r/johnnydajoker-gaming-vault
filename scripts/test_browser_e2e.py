@@ -79,6 +79,16 @@ def check_site(page, url, mobile=False):
 
     # The largest discovery queue must be searchable and distinguish
     # HTTP/browser observations from gameplay verification.
+    # Curated leads show their publisher evidence and require external launch.
+    page.locator("#lab-sort").select_option("curated")
+    page.locator("#lab-search").fill("Hearth & Hollow")
+    lead = page.locator("#lab-list .lab-item")
+    assert lead.count() == 1, "Curated game missing or duplicated"
+    assert "SOURCE-REVIEWED" in lead.inner_text()
+    assert "REVIEW:" in lead.inner_text()
+    assert lead.locator(".lab-source").get_attribute("href") == "https://pixelsmaya.com/"
+    assert lead.locator("button").count() == 0, "Unreviewed embedding offered"
+    page.locator("#lab-search").fill("")
     page.locator("#lab-sort").select_option("source")
     page.locator("#lab-list .lab-item .lab-source").first.wait_for(timeout=8000)
     assert page.locator("#lab-list .lab-item").first.locator(".lab-evidence").count() == 1, "Discovery evidence missing"
