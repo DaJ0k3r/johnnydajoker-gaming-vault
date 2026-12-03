@@ -18,7 +18,7 @@ def card(g):
     css_kind = "resource" if kind == "RESOURCE" else "game"
     return (f'<article class="card" data-genre="{e(g["category"])}">'
             f'<div class="top"><span class="tag">{e(g["category"])}</span>'
-            f'<span class="vault-status verified" title="Catalogue status: verified">✓ Verified</span></div>'
+            f'<span class="vault-status verified" title="Previously checked destination; gameplay and rights may vary">✓ Link checked</span></div>'
             f'<h3>{e(g["title"])}</h3><p>{e(g.get("description") or g.get("notes") or "")}</p>'
             f'<div class="meta"><span class="premium-kind {css_kind}">{kind}</span></div>'
             f'<a href="{e(g["url"])}" target="_blank" rel="noopener noreferrer">'
