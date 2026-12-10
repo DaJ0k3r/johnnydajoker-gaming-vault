@@ -59,6 +59,16 @@ class VaultSmokeTests(unittest.TestCase):
 
     def test_privacy_and_navigation(self):
         self.assertNotIn("googletagmanager.com", HTML)
+        self.assertIn('src="./js/analytics-consent.js"', HTML)
+        self.assertIn('id="analytics-consent"', HTML)
+        self.assertIn('id="analytics-settings"', HTML)
+        ga = (ROOT / "js/analytics-consent.js").read_text(encoding="utf-8")
+        self.assertIn("G-Y1NKE906L3", ga)
+        self.assertIn("choice!==\'granted\'", ga)
+        self.assertIn("allow_google_signals:false", ga)
+        self.assertIn("allow_ad_personalization_signals:false", ga)
+        self.assertIn("johnnydajoker.com", ga)
+        self.assertIn("Optional Google Analytics", (ROOT / "privacy.html").read_text(encoding="utf-8"))
         self.assertIn("static.cloudflareinsights.com", HTML)
         parsed = Tags()
         parsed.feed(HTML)
