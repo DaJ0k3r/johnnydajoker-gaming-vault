@@ -60,6 +60,22 @@
     else if(name==='vault_intro_skip'&&p.method==='skip_button')safe={method:'skip_button'};
     if(safe)w.gtag('event',name,safe);
   };
+  // Capture public launch clicks before UI handlers can redraw the link.
+  // Resolve the URL against the public catalogue; never send raw clicked URLs,
+  // local imports, resources, broken entries or Test Lab destinations.
+  const launchSelector='a.launch, a.vault-rail-item, #featuredlink, #daily-play, #roulette-play, .carbon-feature a, .pick-card a, a.new-drop-card, a.mini-game';
+  function normalUrl(value){
+    try{const u=new w.URL(value);return u.protocol==='https:'?u.href:null;}catch{return null;}
+  }
+  d.addEventListener('click',e=>{
+    const a=e.target?.closest?.(launchSelector);
+    if(!a||a.hidden||a.closest('#vault-testlab, .vault-importer'))return;
+    const href=normalUrl(a.href);
+    if(!href)return;
+    const catalog=Array.isArray(w.VAULT_CATALOG)?w.VAULT_CATALOG:[];
+    const g=catalog.find(g=>g.type==='GAME'&&g.status!=='broken'&&normalUrl(g.url)===href);
+    if(g)w.madhouseTrack('vault_game_launch',{game_name:g.title});
+  },true);
   if(choice==='granted'&&w.navigator.globalPrivacyControl!==true)start();
   else if(choice!=='denied'&&w.navigator.globalPrivacyControl!==true)show();
   if(w.location.hash==='#analytics-preferences')show();
