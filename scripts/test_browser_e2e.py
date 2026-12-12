@@ -4,6 +4,8 @@
 Uses installed Chrome through Playwright, serves checkout locally and deliberately
 blocks third-party traffic. Covers core user journeys, not every external game.
 """
+from io import BytesIO
+import wave
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 import threading
@@ -95,6 +97,51 @@ def check_site(page, url, mobile=False):
     print("PASS " + ("mobile" if mobile else "desktop") +
           " catalogue/search/favourites/daily/roulette/shuffle/feed/player/genre/originals")
 
+
+def check_radio(page, url, mobile=False):
+    """Exercise the actual audio element without using any artist recording."""
+    errors, external = [], []
+    page.on("pageerror", lambda exc: errors.append(str(exc)))
+    page.on("request", lambda req: external.append(req.url)
+            if req.url.startswith(("http://", "https://")) and not req.url.startswith(url) else None)
+    page.goto(url + "previews/madhouse-radio.html", wait_until="domcontentloaded")
+    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 2"), "Radio preview overflows viewport"
+    station = page.locator('[data-station="2"]')
+    station.tap() if mobile else station.click()
+    assert station.get_attribute("aria-pressed") == "true"
+    assert "MIDNIGHT RUN" in page.locator("#station-status").inner_text()
+
+    def silent_wav(name, seconds):
+        payload = BytesIO()
+        with wave.open(payload, "wb") as clip:
+            clip.setparams((1, 2, 8000, 0, "NONE", "not compressed"))
+            clip.writeframes(b"\x00\x00" * 8000 * seconds)
+        return {"name": name, "mimeType": "audio/wav", "buffer": payload.getvalue()}
+
+    page.locator("#local").set_input_files([silent_wav("test-one.wav", 1),
+                                           silent_wav("test-two.wav", 4)])
+    assert "test-one.wav" in page.locator("#status").inner_text()
+    assert page.locator("#player").evaluate("(audio) => audio.paused && audio.currentTime === 0"), "File selection started audio"
+    # A genuine click/tap starts playback without relying on where Chrome
+    # renders its native media control at different viewport widths.
+    page.evaluate("""() => {
+        const button = document.createElement('button');
+        button.id = 'qa-manual-play';
+        button.textContent = 'QA: start audio';
+        button.addEventListener('click', () => document.querySelector('#player').play());
+        document.querySelector('main').append(button);
+    }""")
+    play = page.locator("#qa-manual-play")
+    play.tap() if mobile else play.click()
+    page.wait_for_function("""() => {
+        const player = document.querySelector('#player');
+        return document.querySelector('#status').textContent.includes('test-two.wav')
+            && !player.paused && player.currentTime > 0;
+    }""", timeout=12000)
+    assert not errors, "Radio script errors: " + repr(errors)
+    assert not external, "Radio preview made external requests: " + repr(external)
+    print("PASS " + ("mobile" if mobile else "desktop") + " radio: manual start and two-track playback")
+
 def main():
     server = ThreadingHTTPServer(("127.0.0.1", 0), QuietFiles)
     thread = threading.Thread(target=server.serve_forever, daemon=True)
@@ -114,6 +161,8 @@ def main():
                 page = ctx.new_page()
                 try:
                     check_site(page, url, mobile)
+                    radio = ctx.new_page()
+                    check_radio(radio, url, mobile)
                 finally:
                     ctx.close()
             # First visit must still show Johnny's full cinematic intro;
