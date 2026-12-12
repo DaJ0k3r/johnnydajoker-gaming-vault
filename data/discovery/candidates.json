@@ -2257,6 +2257,343 @@
         "sourceStars": 1
       },
       "editorialNote": "Research resource rather than a confirmed direct-play game. Follow source links to identify individual safe browser-playable games."
+    },
+    {
+      "id": "curated-20261202-freeciv-replacement",
+      "title": "Freeciv Web — replacement server",
+      "category": "Strategy",
+      "entryType": "GAME_CANDIDATE",
+      "sourceUrl": "https://github.com/freeciv/freeciv-web",
+      "playUrl": "https://www.freecivweb.com/",
+      "sourceDescription": "Upstream project lists this community server; old .org address must stay blocked. Test AI turn, mobile and account requirements.",
+      "sourceRequirements": "Upstream project lists this community server; old .org address must stay blocked. Test AI turn, mobile and account requirements. External link only; no copying or embedding assets without review.",
+      "verificationChecklist": "Confirm actual gameplay, safe redirects, free access, controls, device compatibility, accounts/files and rights/terms.",
+      "status": "unverified",
+      "gameplayTested": false,
+      "readyForPublicCatalogue": false,
+      "reviewPriority": "needs-inspection",
+      "discoverySource": "curated-source-review",
+      "automationEvidence": {
+        "http": "not-checked",
+        "browser": "not-tested"
+      },
+      "editorialNote": "Source page reviewed 2026-12-02; gameplay and security not independently tested.",
+      "replacesCatalogueId": 87
+    },
+    {
+      "id": "curated-20261202-mindustry-web",
+      "title": "Mindustry — community web port",
+      "category": "Strategy",
+      "entryType": "GAME_CANDIDATE",
+      "sourceUrl": "https://github.com/khoichon/mindustry-web",
+      "playUrl": "https://khoichon.dev/mindustry-web/offlinemode/build/",
+      "sourceDescription": "Unofficial port; review upstream and port licence/assets, test building, saves and mobile memory.",
+      "sourceRequirements": "Unofficial port; review upstream and port licence/assets, test building, saves and mobile memory. External link only; no copying or embedding assets without review.",
+      "verificationChecklist": "Confirm actual gameplay, safe redirects, free access, controls, device compatibility, accounts/files and rights/terms.",
+      "status": "unverified",
+      "gameplayTested": false,
+      "readyForPublicCatalogue": false,
+      "reviewPriority": "needs-inspection",
+      "discoverySource": "curated-source-review",
+      "automationEvidence": {
+        "http": "not-checked",
+        "browser": "not-tested"
+      },
+      "editorialNote": "Source page reviewed 2026-12-02; gameplay and security not independently tested."
+    },
+    {
+      "id": "curated-20261202-narrow-one",
+      "title": "Narrow One",
+      "category": "Shooter",
+      "entryType": "GAME_CANDIDATE",
+      "sourceUrl": "https://pelicanparty.itch.io/narrow-one",
+      "playUrl": "https://narrow.one/",
+      "sourceDescription": "Developer links direct multiplayer archery game; test guest access, match and touch controls.",
+      "sourceRequirements": "Developer links direct multiplayer archery game; test guest access, match and touch controls. External link only; no copying or embedding assets without review.",
+      "verificationChecklist": "Confirm actual gameplay, safe redirects, free access, controls, device compatibility, accounts/files and rights/terms.",
+      "status": "unverified",
+      "gameplayTested": false,
+      "readyForPublicCatalogue": false,
+      "reviewPriority": "needs-inspection",
+      "discoverySource": "curated-source-review",
+      "automationEvidence": {
+        "http": "not-checked",
+        "browser": "not-tested"
+      },
+      "editorialNote": "Source page reviewed 2026-12-02; gameplay and security not independently tested."
+    },
+    {
+      "id": "curated-20261202-bitburner",
+      "title": "Bitburner",
+      "category": "Simulation",
+      "entryType": "GAME_CANDIDATE",
+      "sourceUrl": "https://github.com/bitburner-official/bitburner-src",
+      "playUrl": "https://bitburner-official.github.io/",
+      "sourceDescription": "Official release build; test terminal controls and saves.",
+      "sourceRequirements": "Official release build; test terminal controls and saves. External link only; no copying or embedding assets without review.",
+      "verificationChecklist": "Confirm actual gameplay, safe redirects, free access, controls, device compatibility, accounts/files and rights/terms.",
+      "status": "unverified",
+      "gameplayTested": false,
+      "readyForPublicCatalogue": false,
+      "reviewPriority": "needs-inspection",
+      "discoverySource": "curated-source-review",
+      "automationEvidence": {
+        "http": "not-checked",
+        "browser": "not-tested"
+      },
+      "editorialNote": "Source page reviewed 2026-12-02; gameplay and security not independently tested."
+    },
+    {
+      "id": "curated-20261202-poom",
+      "title": "POOM",
+      "category": "Shooter",
+      "entryType": "GAME_CANDIDATE",
+      "sourceUrl": "https://freds72.itch.io/poom",
+      "playUrl": "https://freds72.itch.io/poom",
+      "sourceDescription": "Creator-hosted retro shooter; desktop recommended; review assets and mobile performance.",
+      "sourceRequirements": "Creator-hosted retro shooter; desktop recommended; review assets and mobile performance. External link only; no copying or embedding assets without review.",
+      "verificationChecklist": "Confirm actual gameplay, safe redirects, free access, controls, device compatibility, accounts/files and rights/terms.",
+      "status": "unverified",
+      "gameplayTested": false,
+      "readyForPublicCatalogue": false,
+      "reviewPriority": "needs-inspection",
+      "discoverySource": "curated-source-review",
+      "automationEvidence": {
+        "http": "not-checked",
+        "browser": "not-tested"
+      },
+      "editorialNote": "Source page reviewed 2026-12-02; gameplay and security not independently tested."
+    },
+    {
+      "id": "curated-20261202-starblast",
+      "title": "Starblast.io",
+      "category": "Shooter",
+      "entryType": "GAME_CANDIDATE",
+      "sourceUrl": "https://starblast.io/",
+      "playUrl": "https://starblast.io/",
+      "sourceDescription": "Space combat game; ads and optional paid pass disclosed; check free match and redirects.",
+      "sourceRequirements": "Space combat game; ads and optional paid pass disclosed; check free match and redirects. External link only; no copying or embedding assets without review.",
+      "verificationChecklist": "Confirm actual gameplay, safe redirects, free access, controls, device compatibility, accounts/files and rights/terms.",
+      "status": "unverified",
+      "gameplayTested": false,
+      "readyForPublicCatalogue": false,
+      "reviewPriority": "needs-inspection",
+      "discoverySource": "curated-source-review",
+      "automationEvidence": {
+        "http": "not-checked",
+        "browser": "not-tested"
+      },
+      "editorialNote": "Source page reviewed 2026-12-02; gameplay and security not independently tested."
+    },
+    {
+      "id": "curated-20261202-goober-dash",
+      "title": "Goober Dash",
+      "category": "Racing",
+      "entryType": "GAME_CANDIDATE",
+      "sourceUrl": "https://www.winterpixel.com/",
+      "playUrl": "https://jellycade.com/en/games/goober-dash",
+      "sourceDescription": "Studio-linked obstacle race; test guest access, race and touch.",
+      "sourceRequirements": "Studio-linked obstacle race; test guest access, race and touch. External link only; no copying or embedding assets without review.",
+      "verificationChecklist": "Confirm actual gameplay, safe redirects, free access, controls, device compatibility, accounts/files and rights/terms.",
+      "status": "unverified",
+      "gameplayTested": false,
+      "readyForPublicCatalogue": false,
+      "reviewPriority": "needs-inspection",
+      "discoverySource": "curated-source-review",
+      "automationEvidence": {
+        "http": "not-checked",
+        "browser": "not-tested"
+      },
+      "editorialNote": "Source page reviewed 2026-12-02; gameplay and security not independently tested."
+    },
+    {
+      "id": "curated-20261202-rocket-bot-royale",
+      "title": "Rocket Bot Royale",
+      "category": "Shooter",
+      "entryType": "GAME_CANDIDATE",
+      "sourceUrl": "https://www.winterpixel.com/",
+      "playUrl": "https://jellycade.com/en/games/rocket-bot-royale",
+      "sourceDescription": "Studio-linked physics tank battle royale; test match and touch.",
+      "sourceRequirements": "Studio-linked physics tank battle royale; test match and touch. External link only; no copying or embedding assets without review.",
+      "verificationChecklist": "Confirm actual gameplay, safe redirects, free access, controls, device compatibility, accounts/files and rights/terms.",
+      "status": "unverified",
+      "gameplayTested": false,
+      "readyForPublicCatalogue": false,
+      "reviewPriority": "needs-inspection",
+      "discoverySource": "curated-source-review",
+      "automationEvidence": {
+        "http": "not-checked",
+        "browser": "not-tested"
+      },
+      "editorialNote": "Source page reviewed 2026-12-02; gameplay and security not independently tested."
+    },
+    {
+      "id": "curated-20261202-goober-royale",
+      "title": "Goober Royale",
+      "category": "Arcade",
+      "entryType": "GAME_CANDIDATE",
+      "sourceUrl": "https://www.winterpixel.com/",
+      "playUrl": "https://jellycade.com/en/games/goober-royale",
+      "sourceDescription": "Studio-linked shrinking arena game; test match availability and guest access.",
+      "sourceRequirements": "Studio-linked shrinking arena game; test match availability and guest access. External link only; no copying or embedding assets without review.",
+      "verificationChecklist": "Confirm actual gameplay, safe redirects, free access, controls, device compatibility, accounts/files and rights/terms.",
+      "status": "unverified",
+      "gameplayTested": false,
+      "readyForPublicCatalogue": false,
+      "reviewPriority": "needs-inspection",
+      "discoverySource": "curated-source-review",
+      "automationEvidence": {
+        "http": "not-checked",
+        "browser": "not-tested"
+      },
+      "editorialNote": "Source page reviewed 2026-12-02; gameplay and security not independently tested."
+    },
+    {
+      "id": "curated-20261202-hearth-hollow",
+      "title": "Hearth & Hollow",
+      "category": "Strategy",
+      "entryType": "GAME_CANDIDATE",
+      "sourceUrl": "https://pixelsmaya.com/",
+      "playUrl": "https://pixelsmaya.com/games/hearth-and-hollow",
+      "sourceDescription": "Studio-hosted medieval RTS; test gathering, construction and phone controls.",
+      "sourceRequirements": "Studio-hosted medieval RTS; test gathering, construction and phone controls. External link only; no copying or embedding assets without review.",
+      "verificationChecklist": "Confirm actual gameplay, safe redirects, free access, controls, device compatibility, accounts/files and rights/terms.",
+      "status": "unverified",
+      "gameplayTested": false,
+      "readyForPublicCatalogue": false,
+      "reviewPriority": "needs-inspection",
+      "discoverySource": "curated-source-review",
+      "automationEvidence": {
+        "http": "not-checked",
+        "browser": "not-tested"
+      },
+      "editorialNote": "Source page reviewed 2026-12-02; gameplay and security not independently tested."
+    },
+    {
+      "id": "curated-20261202-thornwall",
+      "title": "Thornwall: Garden Tower Defense",
+      "category": "Strategy",
+      "entryType": "GAME_CANDIDATE",
+      "sourceUrl": "https://pixelsmaya.com/",
+      "playUrl": "https://pixelsmaya.com/games/thornwall",
+      "sourceDescription": "Studio-hosted tower defence; test first wave and touch.",
+      "sourceRequirements": "Studio-hosted tower defence; test first wave and touch. External link only; no copying or embedding assets without review.",
+      "verificationChecklist": "Confirm actual gameplay, safe redirects, free access, controls, device compatibility, accounts/files and rights/terms.",
+      "status": "unverified",
+      "gameplayTested": false,
+      "readyForPublicCatalogue": false,
+      "reviewPriority": "needs-inspection",
+      "discoverySource": "curated-source-review",
+      "automationEvidence": {
+        "http": "not-checked",
+        "browser": "not-tested"
+      },
+      "editorialNote": "Source page reviewed 2026-12-02; gameplay and security not independently tested."
+    },
+    {
+      "id": "curated-20261202-prop-aces",
+      "title": "Prop Aces: Dogfight Survival",
+      "category": "Shooter",
+      "entryType": "GAME_CANDIDATE",
+      "sourceUrl": "https://pixelsmaya.com/",
+      "playUrl": "https://pixelsmaya.com/games/prop-aces",
+      "sourceDescription": "Studio-hosted aerial combat; test flight controls and start.",
+      "sourceRequirements": "Studio-hosted aerial combat; test flight controls and start. External link only; no copying or embedding assets without review.",
+      "verificationChecklist": "Confirm actual gameplay, safe redirects, free access, controls, device compatibility, accounts/files and rights/terms.",
+      "status": "unverified",
+      "gameplayTested": false,
+      "readyForPublicCatalogue": false,
+      "reviewPriority": "needs-inspection",
+      "discoverySource": "curated-source-review",
+      "automationEvidence": {
+        "http": "not-checked",
+        "browser": "not-tested"
+      },
+      "editorialNote": "Source page reviewed 2026-12-02; gameplay and security not independently tested."
+    },
+    {
+      "id": "curated-20261202-skyline-stack",
+      "title": "Skyline Stack",
+      "category": "Arcade",
+      "entryType": "GAME_CANDIDATE",
+      "sourceUrl": "https://pixelsmaya.com/",
+      "playUrl": "https://pixelsmaya.com/games/skyline-stack",
+      "sourceDescription": "Studio-hosted timing game; test round, touch and restart.",
+      "sourceRequirements": "Studio-hosted timing game; test round, touch and restart. External link only; no copying or embedding assets without review.",
+      "verificationChecklist": "Confirm actual gameplay, safe redirects, free access, controls, device compatibility, accounts/files and rights/terms.",
+      "status": "unverified",
+      "gameplayTested": false,
+      "readyForPublicCatalogue": false,
+      "reviewPriority": "needs-inspection",
+      "discoverySource": "curated-source-review",
+      "automationEvidence": {
+        "http": "not-checked",
+        "browser": "not-tested"
+      },
+      "editorialNote": "Source page reviewed 2026-12-02; gameplay and security not independently tested."
+    },
+    {
+      "id": "curated-20261202-fruit-merge",
+      "title": "Fruit Merge",
+      "category": "Puzzle",
+      "entryType": "GAME_CANDIDATE",
+      "sourceUrl": "https://pixelsmaya.com/",
+      "playUrl": "https://pixelsmaya.com/games/fruit-merge",
+      "sourceDescription": "Studio-hosted fruit puzzle; test scoring and restart.",
+      "sourceRequirements": "Studio-hosted fruit puzzle; test scoring and restart. External link only; no copying or embedding assets without review.",
+      "verificationChecklist": "Confirm actual gameplay, safe redirects, free access, controls, device compatibility, accounts/files and rights/terms.",
+      "status": "unverified",
+      "gameplayTested": false,
+      "readyForPublicCatalogue": false,
+      "reviewPriority": "needs-inspection",
+      "discoverySource": "curated-source-review",
+      "automationEvidence": {
+        "http": "not-checked",
+        "browser": "not-tested"
+      },
+      "editorialNote": "Source page reviewed 2026-12-02; gameplay and security not independently tested."
+    },
+    {
+      "id": "curated-20261202-0hh1",
+      "title": "0h h1",
+      "category": "Puzzle",
+      "entryType": "GAME_CANDIDATE",
+      "sourceUrl": "https://0hh1.com/",
+      "playUrl": "https://0hh1.com/",
+      "sourceDescription": "Creator's binary logic puzzle; check free play and touch.",
+      "sourceRequirements": "Creator's binary logic puzzle; check free play and touch. External link only; no copying or embedding assets without review.",
+      "verificationChecklist": "Confirm actual gameplay, safe redirects, free access, controls, device compatibility, accounts/files and rights/terms.",
+      "status": "unverified",
+      "gameplayTested": false,
+      "readyForPublicCatalogue": false,
+      "reviewPriority": "needs-inspection",
+      "discoverySource": "curated-source-review",
+      "automationEvidence": {
+        "http": "not-checked",
+        "browser": "not-tested"
+      },
+      "editorialNote": "Source page reviewed 2026-12-02; gameplay and security not independently tested."
+    },
+    {
+      "id": "curated-20261202-0hn0",
+      "title": "0h n0",
+      "category": "Puzzle",
+      "entryType": "GAME_CANDIDATE",
+      "sourceUrl": "https://0hn0.com/",
+      "playUrl": "https://0hn0.com/",
+      "sourceDescription": "Creator's companion logic puzzle; check free play and touch.",
+      "sourceRequirements": "Creator's companion logic puzzle; check free play and touch. External link only; no copying or embedding assets without review.",
+      "verificationChecklist": "Confirm actual gameplay, safe redirects, free access, controls, device compatibility, accounts/files and rights/terms.",
+      "status": "unverified",
+      "gameplayTested": false,
+      "readyForPublicCatalogue": false,
+      "reviewPriority": "needs-inspection",
+      "discoverySource": "curated-source-review",
+      "automationEvidence": {
+        "http": "not-checked",
+        "browser": "not-tested"
+      },
+      "editorialNote": "Source page reviewed 2026-12-02; gameplay and security not independently tested."
     }
   ]
 }
