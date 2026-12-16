@@ -1,0 +1,294 @@
+{
+  "purpose": "Editorial release preparation only; not public catalogue data",
+  "sourcePR": 40,
+  "entries": [
+    {
+      "id": "auto-gh-1490739197",
+      "title": "typhoon-tycoon-3d",
+      "sourceUrl": "https://github.com/jasonycw/typhoon-tycoon-3d",
+      "playUrl": "https://jasonycw.github.io/typhoon-tycoon-3d",
+      "ownerGameplay": {
+        "result": "pass",
+        "device": "Android phone",
+        "date": "2026-12-10",
+        "evidence": "https://github.com/DaJ0k3r/johnnydajoker-gaming-vault/pull/40#issuecomment-7584080426",
+        "exactTestUrlConfirmed": false
+      },
+      "license": null,
+      "assetRights": "pending",
+      "security": "pending",
+      "desktop": "pending",
+      "publication": "hold",
+      "proposedMode": "external-link",
+      "automationEvidence": {
+        "http": "http-200",
+        "browser": "rendered-with-canvas-or-frame (NOT gameplay-tested)",
+        "sourceStars": 0
+      }
+    },
+    {
+      "id": "auto-gh-1083296031",
+      "title": "drive-mad",
+      "sourceUrl": "https://github.com/md-abu-kayser/drive-mad",
+      "playUrl": "https://drive-mad-car-game-71486c.netlify.app",
+      "ownerGameplay": {
+        "result": "pass",
+        "device": "Android phone",
+        "date": "2026-12-10",
+        "evidence": "https://github.com/DaJ0k3r/johnnydajoker-gaming-vault/pull/40#issuecomment-7584080426",
+        "exactTestUrlConfirmed": false
+      },
+      "license": "MIT",
+      "assetRights": "pending",
+      "security": "pending",
+      "desktop": "pending",
+      "publication": "hold",
+      "proposedMode": "external-link",
+      "automationEvidence": {
+        "http": "http-200",
+        "browser": "rendered-with-canvas-or-frame (NOT gameplay-tested)",
+        "sourceStars": 25
+      }
+    },
+    {
+      "id": "auto-gh-1484225350",
+      "title": "fourfold",
+      "sourceUrl": "https://github.com/katabame/fourfold",
+      "playUrl": "https://fourfold.kataba.me",
+      "ownerGameplay": {
+        "result": "pass",
+        "device": "Android phone",
+        "date": "2026-12-10",
+        "evidence": "https://github.com/DaJ0k3r/johnnydajoker-gaming-vault/pull/40#issuecomment-7584080426",
+        "exactTestUrlConfirmed": false
+      },
+      "license": null,
+      "assetRights": "pending",
+      "security": "pending",
+      "desktop": "pending",
+      "publication": "hold",
+      "proposedMode": "external-link",
+      "automationEvidence": {
+        "http": "http-200",
+        "browser": "rendered-with-canvas-or-frame (NOT gameplay-tested)",
+        "sourceStars": 0
+      }
+    },
+    {
+      "id": "auto-gh-1488555461",
+      "title": "lanefall",
+      "sourceUrl": "https://github.com/santiago-pan/lanefall",
+      "playUrl": "https://santiago-pan.github.io/lanefall",
+      "ownerGameplay": {
+        "result": "pass",
+        "device": "Android phone",
+        "date": "2026-12-10",
+        "evidence": "https://github.com/DaJ0k3r/johnnydajoker-gaming-vault/pull/40#issuecomment-7584080426",
+        "exactTestUrlConfirmed": false
+      },
+      "license": null,
+      "assetRights": "pending",
+      "security": "pending",
+      "desktop": "pending",
+      "publication": "hold",
+      "proposedMode": "external-link",
+      "automationEvidence": {
+        "http": "http-200",
+        "browser": "rendered-with-canvas-or-frame (NOT gameplay-tested)",
+        "sourceStars": 0
+      }
+    },
+    {
+      "id": "auto-gh-1485917803",
+      "title": "GnomeMine",
+      "sourceUrl": "https://github.com/Gemberrr69/GnomeMine",
+      "playUrl": "https://gnome-mine.hurch.workers.dev",
+      "ownerGameplay": {
+        "result": "pass",
+        "device": "Android phone",
+        "date": "2026-12-10",
+        "evidence": "https://github.com/DaJ0k3r/johnnydajoker-gaming-vault/pull/40#issuecomment-7584080426",
+        "exactTestUrlConfirmed": false
+      },
+      "license": null,
+      "assetRights": "pending",
+      "security": "pending",
+      "desktop": "pending",
+      "publication": "hold",
+      "proposedMode": "external-link",
+      "automationEvidence": {
+        "http": "http-200",
+        "browser": "rendered-static-or-unclear",
+        "sourceStars": 0
+      }
+    },
+    {
+      "id": "auto-gh-1384624065",
+      "title": "voxel-musou",
+      "sourceUrl": "https://github.com/mike007jd/voxel-musou",
+      "playUrl": "https://voxel-musou.vercel.app",
+      "ownerGameplay": {
+        "result": "pass",
+        "device": "Android phone",
+        "date": "2026-12-10",
+        "evidence": "https://github.com/DaJ0k3r/johnnydajoker-gaming-vault/pull/40#issuecomment-7584080426",
+        "exactTestUrlConfirmed": false
+      },
+      "license": "MIT",
+      "assetRights": "pending",
+      "security": "pending",
+      "desktop": "pending",
+      "publication": "hold",
+      "proposedMode": "external-link",
+      "automationEvidence": {
+        "http": "http-200",
+        "browser": "rendered-with-canvas-or-frame (NOT gameplay-tested)",
+        "sourceStars": 185
+      }
+    },
+    {
+      "id": "auto-gh-679879737",
+      "title": "kiomet",
+      "sourceUrl": "https://github.com/SoftbearStudios/kiomet",
+      "playUrl": "https://kiomet.com",
+      "ownerGameplay": {
+        "result": "pass",
+        "device": "Android phone",
+        "date": "2026-12-10",
+        "evidence": "https://github.com/DaJ0k3r/johnnydajoker-gaming-vault/pull/40#issuecomment-7584080426",
+        "exactTestUrlConfirmed": false
+      },
+      "license": "AGPL-3.0",
+      "assetRights": "pending",
+      "security": "pending",
+      "desktop": "pending",
+      "publication": "hold",
+      "proposedMode": "external-link",
+      "automationEvidence": {
+        "http": "http-200",
+        "browser": "rendered-with-canvas-or-frame (NOT gameplay-tested)",
+        "sourceStars": 183
+      }
+    },
+    {
+      "id": "auto-gh-1483319240",
+      "title": "skedaddle",
+      "sourceUrl": "https://github.com/enanprice/skedaddle",
+      "playUrl": "https://enanprice.github.io/skedaddle",
+      "ownerGameplay": {
+        "result": "pass",
+        "device": "Android phone",
+        "date": "2026-12-10",
+        "evidence": "https://github.com/DaJ0k3r/johnnydajoker-gaming-vault/pull/40#issuecomment-7584080426",
+        "exactTestUrlConfirmed": false
+      },
+      "license": null,
+      "assetRights": "pending",
+      "security": "pending",
+      "desktop": "pending",
+      "publication": "hold",
+      "proposedMode": "external-link",
+      "automationEvidence": {
+        "http": "http-200",
+        "browser": "rendered-with-canvas-or-frame (NOT gameplay-tested)",
+        "sourceStars": 1
+      }
+    },
+    {
+      "id": "auto-gh-93189024",
+      "title": "guitar_bro",
+      "sourceUrl": "https://github.com/makaroni4/guitar_bro",
+      "playUrl": "https://makaroni4.github.io/guitar_bro",
+      "ownerGameplay": {
+        "result": "pass",
+        "device": "Android phone",
+        "date": "2026-12-10",
+        "evidence": "https://github.com/DaJ0k3r/johnnydajoker-gaming-vault/pull/40#issuecomment-7584080426",
+        "exactTestUrlConfirmed": false
+      },
+      "license": "MIT",
+      "assetRights": "pending",
+      "security": "pending",
+      "desktop": "pending",
+      "publication": "hold",
+      "proposedMode": "external-link",
+      "automationEvidence": {
+        "http": "http-200",
+        "browser": "rendered-with-canvas-or-frame (NOT gameplay-tested)",
+        "sourceStars": 159
+      }
+    },
+    {
+      "id": "auto-gh-1300472260",
+      "title": "FOLWARK",
+      "sourceUrl": "https://github.com/GameOwerMedia/FOLWARK",
+      "playUrl": "https://gameowermedia.github.io/FOLWARK",
+      "ownerGameplay": {
+        "result": "pass",
+        "device": "Android phone",
+        "date": "2026-12-10",
+        "evidence": "https://github.com/DaJ0k3r/johnnydajoker-gaming-vault/pull/40#issuecomment-7584080426",
+        "exactTestUrlConfirmed": false
+      },
+      "license": "MIT",
+      "assetRights": "pending",
+      "security": "pending",
+      "desktop": "pending",
+      "publication": "hold",
+      "proposedMode": "external-link",
+      "automationEvidence": {
+        "http": "http-200",
+        "browser": "rendered-with-canvas-or-frame (NOT gameplay-tested)",
+        "sourceStars": 0
+      }
+    },
+    {
+      "id": "auto-gh-1457844649",
+      "title": "uv",
+      "sourceUrl": "https://github.com/UV657/uv",
+      "playUrl": "https://uv657.github.io/uv",
+      "ownerGameplay": {
+        "result": "pass",
+        "device": "Android phone",
+        "date": "2026-12-10",
+        "evidence": "https://github.com/DaJ0k3r/johnnydajoker-gaming-vault/pull/40#issuecomment-7584080426",
+        "exactTestUrlConfirmed": false
+      },
+      "license": null,
+      "assetRights": "pending",
+      "security": "pending",
+      "desktop": "pending",
+      "publication": "hold",
+      "proposedMode": "external-link",
+      "automationEvidence": {
+        "http": "http-200",
+        "browser": "rendered-with-canvas-or-frame (NOT gameplay-tested)",
+        "sourceStars": 0
+      }
+    },
+    {
+      "id": "auto-gh-521575853",
+      "title": "SYNTHBLAST-threejs-game",
+      "sourceUrl": "https://github.com/brianrisk/SYNTHBLAST-threejs-game",
+      "playUrl": "https://synthblast.com",
+      "ownerGameplay": {
+        "result": "pass",
+        "device": "Android phone",
+        "date": "2026-12-10",
+        "evidence": "https://github.com/DaJ0k3r/johnnydajoker-gaming-vault/pull/40#issuecomment-7584080426",
+        "exactTestUrlConfirmed": false
+      },
+      "license": "Apache-2.0",
+      "assetRights": "pending",
+      "security": "pending",
+      "desktop": "pending",
+      "publication": "hold",
+      "proposedMode": "external-link",
+      "automationEvidence": {
+        "http": "http-200",
+        "browser": "rendered-with-canvas-or-frame (NOT gameplay-tested)",
+        "sourceStars": 142
+      }
+    }
+  ]
+}
