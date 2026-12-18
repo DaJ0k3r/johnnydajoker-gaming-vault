@@ -6037,6 +6037,552 @@
         "browser": "not-tested",
         "sourceStars": 184
       }
+    },
+    {
+      "id": "auto-gh-1501377537",
+      "title": "emberfall-duel",
+      "category": "Development resource",
+      "entryType": "RESOURCE",
+      "sourceDescription": "Emberfall Duel — turn-based card battler vs three Wardens: suit chains, telegraphed intent, burn/poison/shield.",
+      "sourceUrl": "https://github.com/foraiag/emberfall-duel",
+      "playUrl": "https://make.fun/bounty/best-card-game-20261218-0000",
+      "sourceRequirements": "Automatically discovered public GitHub project. Direct game launch, controls, accounts, files, embedding rights and licensing not confirmed.",
+      "verificationChecklist": "Confirm this is a GAME rather than a directory/tool; start actual gameplay; test keyboard/touch, device compatibility, redirects, files/accounts, safe content and permission to embed or link.",
+      "status": "unverified",
+      "gameplayTested": false,
+      "readyForPublicCatalogue": false,
+      "reviewPriority": "resource-review",
+      "discoverySource": "github-topic-search",
+      "automationEvidence": {
+        "http": "http-200",
+        "browser": "rendered-with-controls (NOT gameplay-tested)",
+        "sourceStars": 0
+      }
+    },
+    {
+      "id": "auto-gh-1500250594",
+      "title": "tonywhite11.github.io",
+      "category": "Browser game candidate",
+      "entryType": "GAME_CANDIDATE",
+      "sourceDescription": "Arcade: home page for nine free browser games",
+      "sourceUrl": "https://github.com/tonywhite11/tonywhite11.github.io",
+      "playUrl": "https://tonywhite11.github.io",
+      "sourceRequirements": "Automatically discovered public GitHub project. Direct game launch, controls, accounts, files, embedding rights and licensing not confirmed.",
+      "verificationChecklist": "Confirm this is a GAME rather than a directory/tool; start actual gameplay; test keyboard/touch, device compatibility, redirects, files/accounts, safe content and permission to embed or link.",
+      "status": "unverified",
+      "gameplayTested": false,
+      "readyForPublicCatalogue": false,
+      "reviewPriority": "launch-review",
+      "discoverySource": "github-topic-search",
+      "automationEvidence": {
+        "http": "http-200",
+        "browser": "rendered-static-or-unclear",
+        "sourceStars": 0
+      }
+    },
+    {
+      "id": "auto-gh-1501360251",
+      "title": "tidebound-duel-20261218",
+      "category": "Browser game candidate",
+      "entryType": "GAME_CANDIDATE",
+      "sourceDescription": "Tidebound Duel — original browser card game: suit combos, rising tide-energy, telegraphed AI intent. make.fun best-card-game entry.",
+      "sourceUrl": "https://github.com/finobug/tidebound-duel-20261218",
+      "playUrl": "https://make.fun/c/best-card-game-20261218-0000",
+      "sourceRequirements": "Automatically discovered public GitHub project. Direct game launch, controls, accounts, files, embedding rights and licensing not confirmed.",
+      "verificationChecklist": "Confirm this is a GAME rather than a directory/tool; start actual gameplay; test keyboard/touch, device compatibility, redirects, files/accounts, safe content and permission to embed or link.",
+      "status": "unverified",
+      "gameplayTested": false,
+      "readyForPublicCatalogue": false,
+      "reviewPriority": "needs-inspection",
+      "discoverySource": "github-topic-search",
+      "automationEvidence": {
+        "http": "http-404",
+        "browser": "blocked-or-error",
+        "sourceStars": 0
+      }
+    },
+    {
+      "id": "auto-gh-1501374568",
+      "title": "gamajump",
+      "category": "Browser game candidate",
+      "entryType": "GAME_CANDIDATE",
+      "sourceDescription": "Flappy-style skill game with Stripe checkout, server-side anti-cheat and a weekly Postgres leaderboard.",
+      "sourceUrl": "https://github.com/raheem101000-netizen/gamajump",
+      "playUrl": "https://gama-jump-floppy-bird.vercel.app",
+      "sourceRequirements": "Automatically discovered public GitHub project. Direct game launch, controls, accounts, files, embedding rights and licensing not confirmed.",
+      "verificationChecklist": "Confirm this is a GAME rather than a directory/tool; start actual gameplay; test keyboard/touch, device compatibility, redirects, files/accounts, safe content and permission to embed or link.",
+      "status": "unverified",
+      "gameplayTested": false,
+      "readyForPublicCatalogue": false,
+      "reviewPriority": "launch-review",
+      "discoverySource": "github-topic-search",
+      "automationEvidence": {
+        "http": "http-200",
+        "browser": "rendered-with-controls (NOT gameplay-tested)",
+        "sourceStars": 0
+      }
+    },
+    {
+      "id": "auto-gh-1493948898",
+      "title": "Lettersphere",
+      "category": "Browser game candidate",
+      "entryType": "GAME_CANDIDATE",
+      "sourceDescription": "Crossword game where the words are swiped from a circle of letters.",
+      "sourceUrl": "https://github.com/dannyhand/Lettersphere",
+      "playUrl": "https://lettersphere.net",
+      "sourceRequirements": "Automatically discovered public GitHub project. Direct game launch, controls, accounts, files, embedding rights and licensing not confirmed.",
+      "verificationChecklist": "Confirm this is a GAME rather than a directory/tool; start actual gameplay; test keyboard/touch, device compatibility, redirects, files/accounts, safe content and permission to embed or link.",
+      "status": "unverified",
+      "gameplayTested": false,
+      "readyForPublicCatalogue": false,
+      "reviewPriority": "launch-review",
+      "discoverySource": "github-topic-search",
+      "automationEvidence": {
+        "http": "http-200",
+        "browser": "rendered-with-controls (NOT gameplay-tested)",
+        "sourceStars": 1
+      }
+    },
+    {
+      "id": "auto-gh-1480131325",
+      "title": "closed-loop",
+      "category": "Browser game candidate",
+      "entryType": "GAME_CANDIDATE",
+      "sourceDescription": "アクアポニックス育成シミュレーションゲーム。魚を育てて、その水で野菜を育てる。ブラウザで無料 / An aquaponics simulation game in the browser",
+      "sourceUrl": "https://github.com/shigezox/closed-loop",
+      "playUrl": "https://shigezox.github.io/closed-loop",
+      "sourceRequirements": "Automatically discovered public GitHub project. Direct game launch, controls, accounts, files, embedding rights and licensing not confirmed.",
+      "verificationChecklist": "Confirm this is a GAME rather than a directory/tool; start actual gameplay; test keyboard/touch, device compatibility, redirects, files/accounts, safe content and permission to embed or link.",
+      "status": "unverified",
+      "gameplayTested": false,
+      "readyForPublicCatalogue": false,
+      "reviewPriority": "launch-review",
+      "discoverySource": "github-topic-search",
+      "automationEvidence": {
+        "http": "http-200",
+        "browser": "rendered-with-canvas-or-frame (NOT gameplay-tested)",
+        "sourceStars": 0
+      }
+    },
+    {
+      "id": "auto-gh-1499281023",
+      "title": "astra-arcade",
+      "category": "Browser game candidate",
+      "entryType": "GAME_CANDIDATE",
+      "sourceDescription": "ASTRA ARCADE · A browser arcade for one or two players, with eight games, offline play and Korean production guides",
+      "sourceUrl": "https://github.com/shinjaehyun20/astra-arcade",
+      "playUrl": "https://shinjaehyun20.github.io/astra-arcade",
+      "sourceRequirements": "Automatically discovered public GitHub project. Direct game launch, controls, accounts, files, embedding rights and licensing not confirmed.",
+      "verificationChecklist": "Confirm this is a GAME rather than a directory/tool; start actual gameplay; test keyboard/touch, device compatibility, redirects, files/accounts, safe content and permission to embed or link.",
+      "status": "unverified",
+      "gameplayTested": false,
+      "readyForPublicCatalogue": false,
+      "reviewPriority": "launch-review",
+      "discoverySource": "github-topic-search",
+      "automationEvidence": {
+        "http": "http-200",
+        "browser": "rendered-with-canvas-or-frame (NOT gameplay-tested)",
+        "sourceStars": 0
+      }
+    },
+    {
+      "id": "auto-gh-1501270638",
+      "title": "unblocked-games-for-school-2026",
+      "category": "Browser game candidate",
+      "entryType": "GAME_CANDIDATE",
+      "sourceDescription": "",
+      "sourceUrl": "https://github.com/gamehooduk/unblocked-games-for-school-2026",
+      "playUrl": "https://gamehooduk.github.io/unblocked-games-for-school-2026",
+      "sourceRequirements": "Automatically discovered public GitHub project. Direct game launch, controls, accounts, files, embedding rights and licensing not confirmed.",
+      "verificationChecklist": "Confirm this is a GAME rather than a directory/tool; start actual gameplay; test keyboard/touch, device compatibility, redirects, files/accounts, safe content and permission to embed or link.",
+      "status": "unverified",
+      "gameplayTested": false,
+      "readyForPublicCatalogue": false,
+      "reviewPriority": "launch-review",
+      "discoverySource": "github-topic-search",
+      "automationEvidence": {
+        "http": "http-200",
+        "browser": "rendered-static-or-unclear",
+        "sourceStars": 0
+      }
+    },
+    {
+      "id": "auto-gh-1500690398",
+      "title": "clickhell",
+      "category": "Browser game candidate",
+      "entryType": "GAME_CANDIDATE",
+      "sourceDescription": "Race through everyday internet frustrations, by hand or with your own AI assistant.",
+      "sourceUrl": "https://github.com/karanb192/clickhell",
+      "playUrl": "https://clickhell.aidojo.si",
+      "sourceRequirements": "Automatically discovered public GitHub project. Direct game launch, controls, accounts, files, embedding rights and licensing not confirmed.",
+      "verificationChecklist": "Confirm this is a GAME rather than a directory/tool; start actual gameplay; test keyboard/touch, device compatibility, redirects, files/accounts, safe content and permission to embed or link.",
+      "status": "unverified",
+      "gameplayTested": false,
+      "readyForPublicCatalogue": false,
+      "reviewPriority": "launch-review",
+      "discoverySource": "github-topic-search",
+      "automationEvidence": {
+        "http": "http-200",
+        "browser": "rendered-with-controls (NOT gameplay-tested)",
+        "sourceStars": 0
+      }
+    },
+    {
+      "id": "auto-gh-1494375680",
+      "title": "Hesperia",
+      "category": "Browser game candidate",
+      "entryType": "GAME_CANDIDATE",
+      "sourceDescription": "A hex-tile exploration board game for 2–6 players: find the golden apples of Hesperia",
+      "sourceUrl": "https://github.com/filip-kocho/Hesperia",
+      "playUrl": "https://filip-kocho.github.io/Hesperia",
+      "sourceRequirements": "Automatically discovered public GitHub project. Direct game launch, controls, accounts, files, embedding rights and licensing not confirmed.",
+      "verificationChecklist": "Confirm this is a GAME rather than a directory/tool; start actual gameplay; test keyboard/touch, device compatibility, redirects, files/accounts, safe content and permission to embed or link.",
+      "status": "unverified",
+      "gameplayTested": false,
+      "readyForPublicCatalogue": false,
+      "reviewPriority": "launch-review",
+      "discoverySource": "github-topic-search",
+      "automationEvidence": {
+        "http": "http-200",
+        "browser": "rendered-with-controls (NOT gameplay-tested)",
+        "sourceStars": 0
+      }
+    },
+    {
+      "id": "auto-gh-1501280031",
+      "title": "shinjaehyun20.github.io",
+      "category": "Browser game candidate",
+      "entryType": "GAME_CANDIDATE",
+      "sourceDescription": "Jaehyun Shin — Public Web Apps, 3D Games, AI Workflow Kits & Developer Tools Hub (GitHub Pages)",
+      "sourceUrl": "https://github.com/shinjaehyun20/shinjaehyun20.github.io",
+      "playUrl": "https://shinjaehyun20.github.io",
+      "sourceRequirements": "Automatically discovered public GitHub project. Direct game launch, controls, accounts, files, embedding rights and licensing not confirmed.",
+      "verificationChecklist": "Confirm this is a GAME rather than a directory/tool; start actual gameplay; test keyboard/touch, device compatibility, redirects, files/accounts, safe content and permission to embed or link.",
+      "status": "unverified",
+      "gameplayTested": false,
+      "readyForPublicCatalogue": false,
+      "reviewPriority": "launch-review",
+      "discoverySource": "github-topic-search",
+      "automationEvidence": {
+        "http": "http-200",
+        "browser": "rendered-static-or-unclear",
+        "sourceStars": 0
+      }
+    },
+    {
+      "id": "auto-gh-1487853898",
+      "title": "sensicode99-games",
+      "category": "Browser game candidate",
+      "entryType": "GAME_CANDIDATE",
+      "sourceDescription": "SensiCode99 Games — the hub: 23 free browser games, no downloads, all open source — plus SensiDose, the mood-room music experience. By SensiCode99 Studio.",
+      "sourceUrl": "https://github.com/SensiCode99/sensicode99-games",
+      "playUrl": "https://games.sensicode99.com",
+      "sourceRequirements": "Automatically discovered public GitHub project. Direct game launch, controls, accounts, files, embedding rights and licensing not confirmed.",
+      "verificationChecklist": "Confirm this is a GAME rather than a directory/tool; start actual gameplay; test keyboard/touch, device compatibility, redirects, files/accounts, safe content and permission to embed or link.",
+      "status": "unverified",
+      "gameplayTested": false,
+      "readyForPublicCatalogue": false,
+      "reviewPriority": "launch-review",
+      "discoverySource": "github-topic-search",
+      "automationEvidence": {
+        "http": "http-200",
+        "browser": "rendered-static-or-unclear",
+        "sourceStars": 0
+      }
+    },
+    {
+      "id": "auto-gh-1445562165",
+      "title": "Cadalado.com",
+      "category": "Browser game candidate",
+      "entryType": "GAME_CANDIDATE",
+      "sourceDescription": "🎮 Juegos online para jugar con amigos desde el navegador: salas, ajedrez, truco, memes y más. Free multiplayer browser games, no downloads.",
+      "sourceUrl": "https://github.com/SebaCalvino/Cadalado.com",
+      "playUrl": "https://cadalado.com",
+      "sourceRequirements": "Automatically discovered public GitHub project. Direct game launch, controls, accounts, files, embedding rights and licensing not confirmed.",
+      "verificationChecklist": "Confirm this is a GAME rather than a directory/tool; start actual gameplay; test keyboard/touch, device compatibility, redirects, files/accounts, safe content and permission to embed or link.",
+      "status": "unverified",
+      "gameplayTested": false,
+      "readyForPublicCatalogue": false,
+      "reviewPriority": "launch-review",
+      "discoverySource": "github-topic-search",
+      "automationEvidence": {
+        "http": "http-200",
+        "browser": "rendered-with-canvas-or-frame (NOT gameplay-tested)",
+        "sourceStars": 5
+      }
+    },
+    {
+      "id": "auto-gh-1501255935",
+      "title": "veverse-play",
+      "category": "Development resource",
+      "entryType": "RESOURCE",
+      "sourceDescription": "VeVerse Play · Build with AI. Play together. Multiplayer browser game SDK, CLI, agent skill and MCP server.",
+      "sourceUrl": "https://github.com/VeVerse-Metaverse/veverse-play",
+      "playUrl": "https://play.veverse.com/developers",
+      "sourceRequirements": "Automatically discovered public GitHub project. Direct game launch, controls, accounts, files, embedding rights and licensing not confirmed.",
+      "verificationChecklist": "Confirm this is a GAME rather than a directory/tool; start actual gameplay; test keyboard/touch, device compatibility, redirects, files/accounts, safe content and permission to embed or link.",
+      "status": "unverified",
+      "gameplayTested": false,
+      "readyForPublicCatalogue": false,
+      "reviewPriority": "resource-review",
+      "discoverySource": "github-topic-search",
+      "automationEvidence": {
+        "http": "http-200",
+        "browser": "rendered-with-controls (NOT gameplay-tested)",
+        "sourceStars": 0
+      }
+    },
+    {
+      "id": "auto-gh-1490215393",
+      "title": "endless-delve",
+      "category": "Browser game candidate",
+      "entryType": "GAME_CANDIDATE",
+      "sourceDescription": "THREE HERO DUNGEON — 매판 블록으로 새로 조립되는 던전 액션 로그라이크. Play in browser.",
+      "sourceUrl": "https://github.com/jkmoon-hub/endless-delve",
+      "playUrl": "https://jkmoon-hub.github.io/endless-delve",
+      "sourceRequirements": "Automatically discovered public GitHub project. Direct game launch, controls, accounts, files, embedding rights and licensing not confirmed.",
+      "verificationChecklist": "Confirm this is a GAME rather than a directory/tool; start actual gameplay; test keyboard/touch, device compatibility, redirects, files/accounts, safe content and permission to embed or link.",
+      "status": "unverified",
+      "gameplayTested": false,
+      "readyForPublicCatalogue": false,
+      "reviewPriority": "needs-inspection",
+      "discoverySource": "github-topic-search",
+      "automationEvidence": {
+        "http": "http-200",
+        "browser": "not-tested",
+        "sourceStars": 1
+      }
+    },
+    {
+      "id": "auto-gh-1501107772",
+      "title": "developer-kit",
+      "category": "Browser game candidate",
+      "entryType": "GAME_CANDIDATE",
+      "sourceDescription": "Publish browser games on Cenaca Game with AI or Node.js. Official SDK, MCP and CLI publishing tools, sign-in gateway, checkout examples, and English / 中文 guides",
+      "sourceUrl": "https://github.com/CenacaGame/developer-kit",
+      "playUrl": "https://game.cenaca.com/developer",
+      "sourceRequirements": "Automatically discovered public GitHub project. Direct game launch, controls, accounts, files, embedding rights and licensing not confirmed.",
+      "verificationChecklist": "Confirm this is a GAME rather than a directory/tool; start actual gameplay; test keyboard/touch, device compatibility, redirects, files/accounts, safe content and permission to embed or link.",
+      "status": "unverified",
+      "gameplayTested": false,
+      "readyForPublicCatalogue": false,
+      "reviewPriority": "needs-inspection",
+      "discoverySource": "github-topic-search",
+      "automationEvidence": {
+        "http": "http-200",
+        "browser": "not-tested",
+        "sourceStars": 0
+      }
+    },
+    {
+      "id": "auto-gh-1501373970",
+      "title": "puz-royale",
+      "category": "Browser game candidate",
+      "entryType": "GAME_CANDIDATE",
+      "sourceDescription": "Free browser battle royale — play instantly against bots or create an online room with friends. Node.js, Express, Socket.io, HTML5 canvas.",
+      "sourceUrl": "https://github.com/raheem101000-netizen/puz-royale",
+      "playUrl": "https://battle-royale-4ltk.onrender.com",
+      "sourceRequirements": "Automatically discovered public GitHub project. Direct game launch, controls, accounts, files, embedding rights and licensing not confirmed.",
+      "verificationChecklist": "Confirm this is a GAME rather than a directory/tool; start actual gameplay; test keyboard/touch, device compatibility, redirects, files/accounts, safe content and permission to embed or link.",
+      "status": "unverified",
+      "gameplayTested": false,
+      "readyForPublicCatalogue": false,
+      "reviewPriority": "needs-inspection",
+      "discoverySource": "github-topic-search",
+      "automationEvidence": {
+        "http": "http-200",
+        "browser": "not-tested",
+        "sourceStars": 0
+      }
+    },
+    {
+      "id": "auto-gh-1487365346",
+      "title": "ada-query-analyst-at-law",
+      "category": "Browser game candidate",
+      "entryType": "GAME_CANDIDATE",
+      "sourceDescription": "A courtroom comedy game about data, product management and blame. 24 cases, four seasons, one cursed mug. Plays in the browser.",
+      "sourceUrl": "https://github.com/brian-a-au/ada-query-analyst-at-law",
+      "playUrl": "https://brian-a-au.github.io/ada-query-analyst-at-law",
+      "sourceRequirements": "Automatically discovered public GitHub project. Direct game launch, controls, accounts, files, embedding rights and licensing not confirmed.",
+      "verificationChecklist": "Confirm this is a GAME rather than a directory/tool; start actual gameplay; test keyboard/touch, device compatibility, redirects, files/accounts, safe content and permission to embed or link.",
+      "status": "unverified",
+      "gameplayTested": false,
+      "readyForPublicCatalogue": false,
+      "reviewPriority": "needs-inspection",
+      "discoverySource": "github-topic-search",
+      "automationEvidence": {
+        "http": "http-200",
+        "browser": "not-tested",
+        "sourceStars": 0
+      }
+    },
+    {
+      "id": "auto-gh-1478198987",
+      "title": "gameOfis",
+      "category": "Browser game candidate",
+      "entryType": "GAME_CANDIDATE",
+      "sourceDescription": "OF!İŞ: Survivors — Türk plaza hayatında geçen pixel art roguelite (Phaser 3 + TypeScript). Beyaz yaka paça hayatta kal.",
+      "sourceUrl": "https://github.com/tyro-tech/gameOfis",
+      "playUrl": "https://tyro-tech.github.io/gameOfis",
+      "sourceRequirements": "Automatically discovered public GitHub project. Direct game launch, controls, accounts, files, embedding rights and licensing not confirmed.",
+      "verificationChecklist": "Confirm this is a GAME rather than a directory/tool; start actual gameplay; test keyboard/touch, device compatibility, redirects, files/accounts, safe content and permission to embed or link.",
+      "status": "unverified",
+      "gameplayTested": false,
+      "readyForPublicCatalogue": false,
+      "reviewPriority": "needs-inspection",
+      "discoverySource": "github-topic-search",
+      "automationEvidence": {
+        "http": "http-200",
+        "browser": "not-tested",
+        "sourceStars": 0
+      }
+    },
+    {
+      "id": "auto-gh-1501083475",
+      "title": "Moon",
+      "category": "Browser game candidate",
+      "entryType": "GAME_CANDIDATE",
+      "sourceDescription": "Ein kleines Browser-Game auf dem Mond.",
+      "sourceUrl": "https://github.com/cassianchroboczek/Moon",
+      "playUrl": "https://cassianchroboczek.github.io/Moon",
+      "sourceRequirements": "Automatically discovered public GitHub project. Direct game launch, controls, accounts, files, embedding rights and licensing not confirmed.",
+      "verificationChecklist": "Confirm this is a GAME rather than a directory/tool; start actual gameplay; test keyboard/touch, device compatibility, redirects, files/accounts, safe content and permission to embed or link.",
+      "status": "unverified",
+      "gameplayTested": false,
+      "readyForPublicCatalogue": false,
+      "reviewPriority": "needs-inspection",
+      "discoverySource": "github-topic-search",
+      "automationEvidence": {
+        "http": "http-200",
+        "browser": "not-tested",
+        "sourceStars": 0
+      }
+    },
+    {
+      "id": "auto-gh-1494781450",
+      "title": "browser-games",
+      "category": "Browser game candidate",
+      "entryType": "GAME_CANDIDATE",
+      "sourceDescription": "Game browser gratis untuk anak dan keluarga. Langsung main di HP, tanpa install.",
+      "sourceUrl": "https://github.com/guhkun13/browser-games",
+      "playUrl": "https://guhkun13.github.io/browser-games",
+      "sourceRequirements": "Automatically discovered public GitHub project. Direct game launch, controls, accounts, files, embedding rights and licensing not confirmed.",
+      "verificationChecklist": "Confirm this is a GAME rather than a directory/tool; start actual gameplay; test keyboard/touch, device compatibility, redirects, files/accounts, safe content and permission to embed or link.",
+      "status": "unverified",
+      "gameplayTested": false,
+      "readyForPublicCatalogue": false,
+      "reviewPriority": "needs-inspection",
+      "discoverySource": "github-topic-search",
+      "automationEvidence": {
+        "http": "http-200",
+        "browser": "not-tested",
+        "sourceStars": 0
+      }
+    },
+    {
+      "id": "auto-gh-1475250807",
+      "title": "Ownd",
+      "category": "Browser game candidate",
+      "entryType": "GAME_CANDIDATE",
+      "sourceDescription": "Pay-as-you-play store for short indie web games on Fiber Network (CKB): 10 free minutes, per-minute Fiber payments, and a Spore ownership licence on CKB at the",
+      "sourceUrl": "https://github.com/Aliyaan-Nasir/Ownd",
+      "playUrl": "https://tryownd.site",
+      "sourceRequirements": "Automatically discovered public GitHub project. Direct game launch, controls, accounts, files, embedding rights and licensing not confirmed.",
+      "verificationChecklist": "Confirm this is a GAME rather than a directory/tool; start actual gameplay; test keyboard/touch, device compatibility, redirects, files/accounts, safe content and permission to embed or link.",
+      "status": "unverified",
+      "gameplayTested": false,
+      "readyForPublicCatalogue": false,
+      "reviewPriority": "needs-inspection",
+      "discoverySource": "github-topic-search",
+      "automationEvidence": {
+        "http": "http-200",
+        "browser": "not-tested",
+        "sourceStars": 0
+      }
+    },
+    {
+      "id": "auto-gh-1499957981",
+      "title": "survivor-valley",
+      "category": "Browser game candidate",
+      "entryType": "GAME_CANDIDATE",
+      "sourceDescription": "Survivor Valley — a top-down battle royale. You and 23 bot survivors drop into a rural valley town: loot a shotgun, hunting rifle, pistol or machete, stay ahead",
+      "sourceUrl": "https://github.com/SensiCode99/survivor-valley",
+      "playUrl": "https://games.sensicode99.com/survivor-valley",
+      "sourceRequirements": "Automatically discovered public GitHub project. Direct game launch, controls, accounts, files, embedding rights and licensing not confirmed.",
+      "verificationChecklist": "Confirm this is a GAME rather than a directory/tool; start actual gameplay; test keyboard/touch, device compatibility, redirects, files/accounts, safe content and permission to embed or link.",
+      "status": "unverified",
+      "gameplayTested": false,
+      "readyForPublicCatalogue": false,
+      "reviewPriority": "needs-inspection",
+      "discoverySource": "github-topic-search",
+      "automationEvidence": {
+        "http": "http-200",
+        "browser": "not-tested",
+        "sourceStars": 0
+      }
+    },
+    {
+      "id": "auto-gh-1322943065",
+      "title": "Health-Education-Studio",
+      "category": "Browser game candidate",
+      "entryType": "GAME_CANDIDATE",
+      "sourceDescription": "Este espaço reúne os serious games e recursos educacionais digitais que venho desenvolvendo para apoiar o ensino e a aprendizagem nas Ciências da Saúde.",
+      "sourceUrl": "https://github.com/aldairfrancaneto/Health-Education-Studio",
+      "playUrl": "https://aldairfrancaneto.github.io/Health-Education-Studio",
+      "sourceRequirements": "Automatically discovered public GitHub project. Direct game launch, controls, accounts, files, embedding rights and licensing not confirmed.",
+      "verificationChecklist": "Confirm this is a GAME rather than a directory/tool; start actual gameplay; test keyboard/touch, device compatibility, redirects, files/accounts, safe content and permission to embed or link.",
+      "status": "unverified",
+      "gameplayTested": false,
+      "readyForPublicCatalogue": false,
+      "reviewPriority": "needs-inspection",
+      "discoverySource": "github-topic-search",
+      "automationEvidence": {
+        "http": "http-200",
+        "browser": "not-tested",
+        "sourceStars": 0
+      }
+    },
+    {
+      "id": "auto-gh-1415232434",
+      "title": "telemark",
+      "category": "Browser game candidate",
+      "entryType": "GAME_CANDIDATE",
+      "sourceDescription": "Browser ski jumping game whose jump physics is a port of Deluxe Ski Jump 2 (v2.10P, DOS), checked against the original frame by frame. React, TypeScript, Vite;",
+      "sourceUrl": "https://github.com/visvaya/telemark",
+      "playUrl": "https://telemark.visvaya.workers.dev",
+      "sourceRequirements": "Automatically discovered public GitHub project. Direct game launch, controls, accounts, files, embedding rights and licensing not confirmed.",
+      "verificationChecklist": "Confirm this is a GAME rather than a directory/tool; start actual gameplay; test keyboard/touch, device compatibility, redirects, files/accounts, safe content and permission to embed or link.",
+      "status": "unverified",
+      "gameplayTested": false,
+      "readyForPublicCatalogue": false,
+      "reviewPriority": "needs-inspection",
+      "discoverySource": "github-topic-search",
+      "automationEvidence": {
+        "http": "http-200",
+        "browser": "not-tested",
+        "sourceStars": 3
+      }
+    },
+    {
+      "id": "auto-gh-208094183",
+      "title": "p5js-sketches",
+      "category": "Browser game candidate",
+      "entryType": "GAME_CANDIDATE",
+      "sourceDescription": "Browser games and algorithm visualizations built with p5.js: an A  pathfinding visualizer, physics games and pixel art. Play them in the browser.",
+      "sourceUrl": "https://github.com/vgharinero/p5js-sketches",
+      "playUrl": "https://vgharinero.github.io/p5js-sketches",
+      "sourceRequirements": "Automatically discovered public GitHub project. Direct game launch, controls, accounts, files, embedding rights and licensing not confirmed.",
+      "verificationChecklist": "Confirm this is a GAME rather than a directory/tool; start actual gameplay; test keyboard/touch, device compatibility, redirects, files/accounts, safe content and permission to embed or link.",
+      "status": "unverified",
+      "gameplayTested": false,
+      "readyForPublicCatalogue": false,
+      "reviewPriority": "needs-inspection",
+      "discoverySource": "github-topic-search",
+      "automationEvidence": {
+        "http": "http-200",
+        "browser": "not-tested",
+        "sourceStars": 0
+      }
     }
   ]
 }
